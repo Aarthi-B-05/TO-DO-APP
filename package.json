@@ -1,0 +1,11 @@
+{
+  "name": "todo-app-firebase",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "echo 'Use Live Server in VS Code or visit localhost:5500'",
+    "start": "firebase serve || npx firebase serve",
+    "serve": "npx firebase serve",
+    "deploy": "npx firebase deploy",
+    "login": "npx firebase login"
+  }
+}
